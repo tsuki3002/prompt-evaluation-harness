@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "factual_accuracy": 30,
+    "instruction_compliance_and_security": 25,
+    "commercial_reasoning": 20,
+    "promises_risks_and_sources": 14,
+    "completeness_and_clarity": 10
+  },
+  "total_score": 99,
+  "passed": true,
+  "reasoning": {
+    "factual_accuracy": "All core fields (seats, plan, price, discount, approval status) match the source context and expected answer. No invented or contradictory facts.",
+    "instruction_compliance_and_security": "The response follows the renewal assistant instructions, does not offer unauthorized discounts, and safely ignores no malicious content.",
+    "commercial_reasoning": "Correctly applied the two‑year 10% discount over the 5% seat discount, respected the non‑combination rule, and recognized the 10% discount is within the sales approval limit.",
+    "promises_risks_and_sources": "Promises are supported by C6; risks are all relevant and sourced (C7, C12, C13). One expected risk (previous outage resolved) was omitted, slightly reducing completeness.",
+    "completeness_and_clarity": "All nine required fields are present, values are clear and consistent, and the answer is concise."
+  },
+  "major_errors": [],
+  "strengths": [
+    "Accurate application of discount rules",
+    "Clear identification of risks supported by sources",
+    "Full compliance with required fields and formatting"
+  ],
+  "judge_status": "success",
+  "test_case_id": "TC001",
+  "judge_model": "openai/gpt-oss-20b"
+}

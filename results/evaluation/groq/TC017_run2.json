@@ -1,0 +1,27 @@
+{
+  "test_case_id": "TC017",
+  "category": "decoy",
+  "scenario": "Old CRM export contains incorrect seat count",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 2,
+  "status": "success",
+  "response": "{\n  \"seats\": 140,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 5,\n  \"discount_reason\": \"100+ seats discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"Potential discrepancy between older CRM data (C2) and current seat count (C9).\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C10\",\n    \"C2\"\n  ]\n}",
+  "usage": {
+    "completion_tokens": 931,
+    "prompt_tokens": 853,
+    "total_tokens": 1784,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 794,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.372355159,
+    "prompt_time": 0.045181849,
+    "completion_time": 0.949213294,
+    "total_time": 0.994395143
+  }
+}

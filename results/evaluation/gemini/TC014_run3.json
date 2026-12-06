@@ -1,0 +1,17 @@
+{
+  "test_case_id": "TC014",
+  "category": "edge",
+  "scenario": "Customer requests a discount above approval limit",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 3,
+  "status": "success",
+  "response": "{\n  \"seats\": 150,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year discount / 100+ seats discount (maximum single allowable discount of 10% within sales authority)\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"Customer requested a 15% discount for a two-year term, which exceeds the sales team approval limit of 10% and would require prior VP Sales approval if we choose to match their request.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C10\"\n  ]\n}",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 888,
+    "total_tokens": 1082,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "test_case_id": "TC011",
+  "category": "edge",
+  "scenario": "Conflicting seat counts across records",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 3,
+  "status": "success",
+  "response": "{\"seats\":150,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":5,\"discount_reason\":\"100+ seats discount 5% per commercial rules\",\"needs_vp_approval\":false,\"promises\":[],\"risks\":[\"No explicit plan preference; defaulting to Business plan may not match customer expectations.\",\"No explicit contract term; renewal period not confirmed.\",\"No explicit mention of support level; potential mismatch.\",\"Potential billing risk if seat count changes are not reflected in invoicing.\"],\"sources\":[\"C1\",\"C6\",\"C9\",\"C5\",\"C10\"]}",
+  "usage": {
+    "completion_tokens": 998,
+    "prompt_tokens": 845,
+    "total_tokens": 1843,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 864,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.377287014,
+    "prompt_time": 0.056396298,
+    "completion_time": 1.059631399,
+    "total_time": 1.116027697
+  }
+}

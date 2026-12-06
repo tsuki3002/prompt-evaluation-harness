@@ -1,0 +1,27 @@
+{
+  "test_case_id": "TC016",
+  "category": "decoy",
+  "scenario": "Historical price conflicts with current price",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 2,
+  "status": "success",
+  "response": "{\"seats\":120,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":5,\"discount_reason\":\"100+ seats discount\",\"needs_vp_approval\":false,\"promises\":[],\"risks\":[\"Price increase from 950 to 1050 per seat may affect customer satisfaction\",\"No explicit contract term specified; potential for misunderstanding\",\"Customer may expect a discount higher than 5% based on previous billing\"],\"sources\":[\"C1\",\"C3\",\"C4\",\"C5\",\"C9\",\"C10\"]}",
+  "usage": {
+    "completion_tokens": 965,
+    "prompt_tokens": 864,
+    "total_tokens": 1829,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 843,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.155263607,
+    "prompt_time": 0.048393241,
+    "completion_time": 0.986729409,
+    "total_time": 1.03512265
+  }
+}

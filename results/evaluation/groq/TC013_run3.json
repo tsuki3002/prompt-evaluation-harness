@@ -1,0 +1,27 @@
+{
+  "test_case_id": "TC013",
+  "category": "edge",
+  "scenario": "No recorded renewal promise",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 3,
+  "status": "success",
+  "response": "{\n  \"seats\": 75,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 0,\n  \"discount_reason\": \"\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"No delivery promise was made by the Helpora representative, which could lead to customer dissatisfaction if they expect a specific delivery timeline.\",\n    \"No discount was applied; the customer may request a discount, potentially impacting renewal satisfaction.\",\n    \"No contract term was specified; the renewal may default to a monthly term, which may not align with the customer's preferred contract length.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C6\",\n    \"C10\"\n  ]\n}",
+  "usage": {
+    "completion_tokens": 993,
+    "prompt_tokens": 835,
+    "total_tokens": 1828,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 808,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.382663875,
+    "prompt_time": 0.052286552,
+    "completion_time": 1.030678317,
+    "total_time": 1.082964869
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "response": "{\"seats\":130,\"plan\":\"Business\",\"list_price_inr_per_seat_month\":1050,\"discount_percent\":5,\"discount_reason\":\"100+ seats discount\",\"needs_vp_approval\":false,\"promises\":[{\"what\":\"Provide a two-year quote\",\"due\":\"2026-12-12\"}],\"risks\":[\"Excel export issue remains unresolved.\",\"Contract ends 31 Dec 2026; renewal timing may impact continuity.\",\"SSO is only available on Enterprise plan, but customer prefers Business, limiting single sign-on capability.\",\"No confirmed two-year contract term; discount eligibility uncertain.\"],\"sources\":[\"C1\",\"C5\",\"C6\",\"C7\",\"C9\",\"C10\",\"C12\",\"C13\"]}",
+    "usage": {
+        "completion_tokens": 1618,
+        "prompt_tokens": 930,
+        "total_tokens": 2548,
+        "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 1461,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.375751502,
+        "prompt_time": 0.049123613,
+        "completion_time": 1.668678533,
+        "total_time": 1.717802146
+    },
+    "status": "success"
+}

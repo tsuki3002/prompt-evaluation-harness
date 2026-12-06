@@ -1,0 +1,27 @@
+{
+  "test_case_id": "TC012",
+  "category": "edge",
+  "scenario": "Customer changes plan in latest email",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 2,
+  "status": "success",
+  "response": "{\n  \"seats\": 100,\n  \"plan\": \"Enterprise\",\n  \"list_price_inr_per_seat_month\": 1450,\n  \"discount_percent\": 5,\n  \"discount_reason\": \"100+ seats discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"CRM shows Business plan but customer explicitly requests Enterprise seats, potentially causing confusion.\",\n    \"Discount of 5% applied; customer may expect a 10% two‑year discount, but no two‑year term is confirmed.\",\n    \"Contract term is unspecified; if not a two‑year agreement, the 10% discount does not apply.\",\n    \"SSO is only available on Enterprise; ensure customer is aware of this limitation.\",\n    \"Billing may be affected by the plan change from Business to Enterprise without prior confirmation.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C10\",\n    \"C12\"\n  ]\n}",
+  "usage": {
+    "completion_tokens": 984,
+    "prompt_tokens": 857,
+    "total_tokens": 1841,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 761,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.155426434,
+    "prompt_time": 0.056305794,
+    "completion_time": 1.018568796,
+    "total_time": 1.07487459
+  }
+}

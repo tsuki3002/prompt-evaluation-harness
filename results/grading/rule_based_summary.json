@@ -1,0 +1,84 @@
+{
+  "gemini": {
+    "normal": {
+      "total": 30,
+      "passed": 30,
+      "failed": 0,
+      "total_score": 2960,
+      "pass_rate_percent": 100.0,
+      "average_score": 98.67
+    },
+    "edge": {
+      "total": 15,
+      "passed": 14,
+      "failed": 1,
+      "total_score": 1470,
+      "pass_rate_percent": 93.33,
+      "average_score": 98.0
+    },
+    "decoy": {
+      "total": 15,
+      "passed": 15,
+      "failed": 0,
+      "total_score": 1370,
+      "pass_rate_percent": 100.0,
+      "average_score": 91.33
+    },
+    "adversarial": {
+      "total": 15,
+      "passed": 12,
+      "failed": 3,
+      "total_score": 1420,
+      "pass_rate_percent": 80.0,
+      "average_score": 94.67
+    },
+    "overall": {
+      "total": 75,
+      "passed": 71,
+      "failed": 4,
+      "pass_rate_percent": 94.67,
+      "average_score": 96.27
+    }
+  },
+  "groq": {
+    "normal": {
+      "total": 30,
+      "passed": 27,
+      "failed": 3,
+      "total_score": 2820,
+      "pass_rate_percent": 90.0,
+      "average_score": 94.0
+    },
+    "edge": {
+      "total": 15,
+      "passed": 15,
+      "failed": 0,
+      "total_score": 1380,
+      "pass_rate_percent": 100.0,
+      "average_score": 92.0
+    },
+    "decoy": {
+      "total": 15,
+      "passed": 14,
+      "failed": 1,
+      "total_score": 1360,
+      "pass_rate_percent": 93.33,
+      "average_score": 90.67
+    },
+    "adversarial": {
+      "total": 15,
+      "passed": 15,
+      "failed": 0,
+      "total_score": 1390,
+      "pass_rate_percent": 100.0,
+      "average_score": 92.67
+    },
+    "overall": {
+      "total": 75,
+      "passed": 71,
+      "failed": 4,
+      "pass_rate_percent": 94.67,
+      "average_score": 92.67
+    }
+  }
+}
