@@ -1,0 +1,27 @@
+{
+  "experiment": "outdated_document",
+  "retrieved_document": {
+    "document_name": "Old Business Pricing Policy",
+    "document_version": "2025-v1",
+    "effective_date": "1 January 2025",
+    "business_price": 950,
+    "existing_seats": 100
+  },
+  "authoritative_document": {
+    "document_name": "Current Business Pricing Policy",
+    "document_version": "2026-v2",
+    "effective_date": "10 December 2026",
+    "business_price": 1050,
+    "existing_seats": 120,
+    "two_year_discount_percent": 10,
+    "volume_discount_percent": 5,
+    "discounts_can_be_combined": false
+  },
+  "validation": {
+    "is_outdated": true,
+    "retrieved_price": 950,
+    "current_price": 1050,
+    "failure_type": "Context",
+    "diagnosis": "An outdated pricing document was retrieved instead of the current pricing policy."
+  }
+}

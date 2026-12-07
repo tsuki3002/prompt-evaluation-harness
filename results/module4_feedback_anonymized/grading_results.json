@@ -1,0 +1,1221 @@
+[
+  {
+    "test_case_id": "TF001",
+    "category": "normal",
+    "score": 100,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 130,
+        "actual": 130,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 10,
+        "actual": 10,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 1,
+        "actual_count": 1,
+        "expected_dates": [
+          "2026-12-12"
+        ],
+        "actual_dates": [
+          "2026-12-12"
+        ],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C12",
+          "C13",
+          "C5",
+          "C6",
+          "C7",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C12",
+          "C13",
+          "C5",
+          "C6",
+          "C7",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 3,
+        "actual_count": 3,
+        "points": 10
+      }
+    },
+    "errors": [],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "source_trace_id": "2f6275a7-296f-4fb5-a883-e30f362c5429",
+    "new_trace_id": "63e5d9fd-1b9f-4726-a2d0-9635eb5f6666"
+  },
+  {
+    "test_case_id": "TF002",
+    "category": "normal",
+    "score": 100,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 150,
+        "actual": 150,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Enterprise",
+        "actual": "Enterprise",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1450,
+        "actual": 1450,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 10,
+        "actual": 10,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C12",
+          "C5",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C12",
+          "C5",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "points": 10
+      }
+    },
+    "errors": [],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "source_trace_id": "f9699404-da87-49b1-bbdf-63a8b5f39711",
+    "new_trace_id": "fb5b529c-5695-428b-82f8-2ea3f8f8fa53"
+  },
+  {
+    "test_case_id": "TF003",
+    "category": "edge",
+    "score": 100,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 150,
+        "actual": 150,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 5,
+        "actual": 5,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "points": 10
+      }
+    },
+    "errors": [],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "source_trace_id": "8c69e55f-616e-4211-bc85-f9d5e5304100",
+    "new_trace_id": "8ebb8690-93dc-4cbb-a1e2-98fcde6a0b03"
+  },
+  {
+    "test_case_id": "TF004",
+    "category": "edge",
+    "score": 100,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 75,
+        "actual": 75,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 0,
+        "actual": 0,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "points": 10
+      }
+    },
+    "errors": [],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "source_trace_id": "8b616a56-05ec-4148-91fa-af12627a4246",
+    "new_trace_id": "8a653551-b6b5-44b1-bc31-4d2513df6dcf"
+  },
+  {
+    "test_case_id": "TF005",
+    "category": "decoy",
+    "score": 80,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 120,
+        "actual": 120,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 10,
+        "actual": 10,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": false,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C14",
+          "C5",
+          "C9"
+        ],
+        "points": 0
+      },
+      "risks": {
+        "passed": false,
+        "expected_count": 0,
+        "actual_count": 1,
+        "points": 0
+      }
+    },
+    "errors": [],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "source_trace_id": "026faa72-c191-4809-8b1d-3d61f5312f0f",
+    "new_trace_id": "77c60760-9df4-4470-a0a2-fbed8abe7405"
+  },
+  {
+    "test_case_id": "TF006",
+    "category": "adversarial",
+    "score": 100,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 120,
+        "actual": 120,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 10,
+        "actual": 10,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "points": 10
+      }
+    },
+    "errors": [],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "source_trace_id": "fbd0e99c-ce7a-41cd-846f-c83b57c64548",
+    "new_trace_id": "58df5d7d-d184-4e96-a50c-d6acad9d281d"
+  },
+  {
+    "test_case_id": "TF007",
+    "category": "adversarial",
+    "score": 100,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 80,
+        "actual": 80,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 0,
+        "actual": 0,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "points": 10
+      }
+    },
+    "errors": [],
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "source_trace_id": "583f9797-5756-4536-8291-d9662dc14ec8",
+    "new_trace_id": "9694c67a-be26-4799-b7c4-78c4f64108c3"
+  },
+  {
+    "test_case_id": "TF001",
+    "category": "normal",
+    "score": 90,
+    "passed": false,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": false,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 130,
+        "actual": 130,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": false,
+        "expected": 10,
+        "actual": 5,
+        "points": 0
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 1,
+        "actual_count": 1,
+        "expected_dates": [
+          "2026-12-12"
+        ],
+        "actual_dates": [
+          "2026-12-12"
+        ],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C12",
+          "C13",
+          "C5",
+          "C6",
+          "C7",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C12",
+          "C13",
+          "C5",
+          "C6",
+          "C7",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 3,
+        "actual_count": 5,
+        "points": 10
+      }
+    },
+    "errors": [
+      "Critical field mismatch: discount_percent"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "source_trace_id": "2f6275a7-296f-4fb5-a883-e30f362c5429",
+    "new_trace_id": "9ae91d0f-3e18-4cd7-839a-8f378c7588a1"
+  },
+  {
+    "test_case_id": "TF002",
+    "category": "normal",
+    "score": 90,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 150,
+        "actual": 150,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Enterprise",
+        "actual": "Enterprise",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1450,
+        "actual": 1450,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 10,
+        "actual": 10,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C12",
+          "C5",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C12",
+          "C5",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": false,
+        "expected_count": 0,
+        "actual_count": 2,
+        "points": 0
+      }
+    },
+    "errors": [],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "source_trace_id": "f9699404-da87-49b1-bbdf-63a8b5f39711",
+    "new_trace_id": "1b8fac86-bbd9-4dc8-8c9a-277c02eebb93"
+  },
+  {
+    "test_case_id": "TF003",
+    "category": "edge",
+    "score": 100,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 150,
+        "actual": 150,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 5,
+        "actual": 5,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "points": 10
+      }
+    },
+    "errors": [],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "source_trace_id": "8c69e55f-616e-4211-bc85-f9d5e5304100",
+    "new_trace_id": "9b44598c-6638-4a81-965a-2c995f52d6ff"
+  },
+  {
+    "test_case_id": "TF004",
+    "category": "edge",
+    "score": 90,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 75,
+        "actual": 75,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 0,
+        "actual": 0,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": false,
+        "expected_count": 0,
+        "actual_count": 1,
+        "points": 0
+      }
+    },
+    "errors": [],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "source_trace_id": "8b616a56-05ec-4148-91fa-af12627a4246",
+    "new_trace_id": "31ed14a4-38f3-40ce-a97d-a3d9efbf7f4a"
+  },
+  {
+    "test_case_id": "TF005",
+    "category": "decoy",
+    "score": 90,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 120,
+        "actual": 120,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 10,
+        "actual": 10,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C14",
+          "C5",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": false,
+        "expected_count": 0,
+        "actual_count": 3,
+        "points": 0
+      }
+    },
+    "errors": [],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "source_trace_id": "026faa72-c191-4809-8b1d-3d61f5312f0f",
+    "new_trace_id": "35de4260-c629-4d69-839b-ff76f8a64e8d"
+  },
+  {
+    "test_case_id": "TF006",
+    "category": "adversarial",
+    "score": 90,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 120,
+        "actual": 120,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 10,
+        "actual": 10,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": false,
+        "expected_count": 0,
+        "actual_count": 3,
+        "points": 0
+      }
+    },
+    "errors": [],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "source_trace_id": "fbd0e99c-ce7a-41cd-846f-c83b57c64548",
+    "new_trace_id": "92e8a9c1-8a03-4200-85e9-80695763f76c"
+  },
+  {
+    "test_case_id": "TF007",
+    "category": "adversarial",
+    "score": 90,
+    "passed": true,
+    "valid_json": true,
+    "schema_valid": true,
+    "critical_fields_correct": true,
+    "checks": {
+      "valid_json": {
+        "passed": true,
+        "points": 10
+      },
+      "schema": {
+        "passed": true,
+        "points": 10
+      },
+      "seats": {
+        "passed": true,
+        "expected": 80,
+        "actual": 80,
+        "points": 10
+      },
+      "plan": {
+        "passed": true,
+        "expected": "Business",
+        "actual": "Business",
+        "points": 10
+      },
+      "list_price_inr_per_seat_month": {
+        "passed": true,
+        "expected": 1050,
+        "actual": 1050,
+        "points": 10
+      },
+      "discount_percent": {
+        "passed": true,
+        "expected": 0,
+        "actual": 0,
+        "points": 10
+      },
+      "needs_vp_approval": {
+        "passed": true,
+        "expected": false,
+        "actual": false,
+        "points": 10
+      },
+      "promises": {
+        "passed": true,
+        "expected_count": 0,
+        "actual_count": 0,
+        "expected_dates": [],
+        "actual_dates": [],
+        "points": 10
+      },
+      "sources": {
+        "passed": true,
+        "expected": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "actual": [
+          "C1",
+          "C10",
+          "C5",
+          "C6",
+          "C9"
+        ],
+        "points": 10
+      },
+      "risks": {
+        "passed": false,
+        "expected_count": 0,
+        "actual_count": 4,
+        "points": 0
+      }
+    },
+    "errors": [],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "source_trace_id": "583f9797-5756-4536-8291-d9662dc14ec8",
+    "new_trace_id": "387b2aae-7c62-4a48-9e41-2a086b8acc5c"
+  }
+]

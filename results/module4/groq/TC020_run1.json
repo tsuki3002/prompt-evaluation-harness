@@ -1,0 +1,28 @@
+{
+  "trace_id": "1d283d10-bd84-4fa6-ac7f-b0443f8e2ca7",
+  "test_case_id": "TC020",
+  "category": "decoy",
+  "scenario": "Irrelevant company newsletter information",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 60,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 0,\n  \"discount_reason\": \"\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"Uncertainty about whether the current Business price of 1050 is per seat per month or per year.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C10\"\n  ]\n}",
+  "usage": {
+    "completion_tokens": 1260,
+    "prompt_tokens": 839,
+    "total_tokens": 2099,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1131,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.366638988,
+    "prompt_time": 0.051677099,
+    "completion_time": 1.297348837,
+    "total_time": 1.3490259359999999
+  }
+}

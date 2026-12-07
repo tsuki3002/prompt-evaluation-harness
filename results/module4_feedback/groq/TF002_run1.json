@@ -1,0 +1,50 @@
+{
+  "new_trace_id": "c936734e-db25-48c6-9e89-e15a2aaedc0f",
+  "source_trace_id": "f9699404-da87-49b1-bbdf-63a8b5f39711",
+  "source_session_id": "gemini-TC003-run1",
+  "source_ticket_id": "TC003",
+  "test_case_id": "TF002",
+  "category": "normal",
+  "failure_type": "Not diagnosed",
+  "scenario": "Enterprise renewal with two-year contract",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 150,\n  \"plan\": \"Enterprise\",\n  \"list_price_inr_per_seat_month\": 1450,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount per current commercial rules\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"Discount cannot be combined with seat-based discount; ensure only one discount is applied.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C10\",\n    \"C12\"\n  ]\n}",
+  "expected": {
+    "seats": 150,
+    "plan": "Enterprise",
+    "list_price_inr_per_seat_month": 1450,
+    "discount_percent": 10,
+    "discount_reason": "Two-year contract discount",
+    "needs_vp_approval": false,
+    "promises": [],
+    "risks": [],
+    "sources": [
+      "C1",
+      "C5",
+      "C9",
+      "C10",
+      "C12"
+    ]
+  },
+  "human_verified": true,
+  "usage": {
+    "completion_tokens": 1023,
+    "prompt_tokens": 857,
+    "total_tokens": 1880,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 885,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.403675411,
+    "prompt_time": 0.243920702,
+    "completion_time": 1.046364655,
+    "total_time": 1.2902853570000001
+  }
+}

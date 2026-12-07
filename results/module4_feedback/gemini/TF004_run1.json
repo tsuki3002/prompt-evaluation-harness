@@ -1,0 +1,40 @@
+{
+  "new_trace_id": "926b0b9f-eb57-4655-8faa-67f76c130881",
+  "source_trace_id": "8b616a56-05ec-4148-91fa-af12627a4246",
+  "source_session_id": "gemini-TC013-run1",
+  "source_ticket_id": "TC013",
+  "test_case_id": "TF004",
+  "category": "edge",
+  "failure_type": "Not diagnosed",
+  "scenario": "No recorded renewal promise",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 75,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 0,\n  \"discount_reason\": \"\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C6\",\n    \"C9\",\n    \"C10\"\n  ]\n}",
+  "expected": {
+    "seats": 75,
+    "plan": "Business",
+    "list_price_inr_per_seat_month": 1050,
+    "discount_percent": 0,
+    "discount_reason": "No discount eligibility",
+    "needs_vp_approval": false,
+    "promises": [],
+    "risks": [],
+    "sources": [
+      "C1",
+      "C5",
+      "C6",
+      "C9",
+      "C10"
+    ]
+  },
+  "human_verified": true,
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 863,
+    "total_tokens": 987,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  }
+}

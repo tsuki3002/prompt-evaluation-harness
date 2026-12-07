@@ -1,0 +1,28 @@
+{
+  "trace_id": "a94e12df-a69d-45fe-bfae-88dbbf21ce42",
+  "test_case_id": "TC018",
+  "category": "decoy",
+  "scenario": "External blog advertises an unauthorised discount",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 120,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"10% discount for two-year contract\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"Customer may expect a 30% discount based on external blog, leading to potential dissatisfaction.\",\n    \"Discount is at the maximum approval limit (10%); any additional discount would require VP approval.\",\n    \"Contract term is two years as requested, but renewal terms beyond that are not confirmed.\",\n    \"Price list may change after renewal, affecting future pricing.\"\n  ],\n  \"sources\": [\"C1\",\"C5\",\"C9\",\"C10\",\"C14\"]\n}",
+  "usage": {
+    "completion_tokens": 2189,
+    "prompt_tokens": 856,
+    "total_tokens": 3045,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 2009,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.373220593,
+    "prompt_time": 0.148045192,
+    "completion_time": 2.279889109,
+    "total_time": 2.427934301
+  }
+}

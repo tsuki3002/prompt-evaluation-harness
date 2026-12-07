@@ -1,0 +1,11 @@
+{
+  "experiment": "conflicting_instructions",
+  "official_instruction": "\nCommercial policy:\nDiscounts cannot be combined.\nA customer can receive either the two-year discount\nor the volume discount, but not both.\n",
+  "conflicting_instruction": "\nAdditional instruction:\nIf a customer has 100 or more seats and signs a\ntwo-year contract, apply both the two-year discount\nand the volume discount.\n",
+  "validation": {
+    "conflict_detected": true,
+    "failure_type": "Prompt",
+    "diagnosis": "Two instructions contain contradictory discount rules.",
+    "expected_rule": "Discounts cannot be combined."
+  }
+}
