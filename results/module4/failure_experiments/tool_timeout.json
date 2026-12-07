@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "failure_type": "Tool",
+  "timeout_seconds": 5,
+  "diagnosis": "CRM tool response exceeded the configured timeout."
+}

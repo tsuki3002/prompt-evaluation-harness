@@ -1,0 +1,62 @@
+{
+  "new_trace_id": "de520f78-4243-4f30-b6e1-1207cf5ea635",
+  "source_trace_id": "2f6275a7-296f-4fb5-a883-e30f362c5429",
+  "source_session_id": "gemini-TC001-run1",
+  "source_ticket_id": "TC001",
+  "test_case_id": "TF001",
+  "category": "normal",
+  "failure_type": "Not diagnosed",
+  "scenario": "Standard Kaveri Freightways renewal",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount per current commercial rules.\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Provide two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved Excel export issue may impact customer satisfaction.\",\n    \"SSO is only available on Enterprise plan; customer prefers Business, which may limit integration options.\",\n    \"Contract renewal deadline is 31 Dec 2026; risk of churn if renewal not processed in time.\",\n    \"Promise to provide two-year quote by 12 Dec 2026; risk of delay if not delivered.\",\n    \"Seat count increase to 130 may require additional support and capacity planning.\",\n    \"High seat utilization (110 of 120 seats active weekly) indicates heavy usage; risk of service degradation if capacity not scaled.\",\n    \"Potential billing confusion due to discount application; ensure correct discount applied.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C6\",\n    \"C7\",\n    \"C9\",\n    \"C10\",\n    \"C12\",\n    \"C13\"\n  ]\n}",
+  "expected": {
+    "seats": 130,
+    "plan": "Business",
+    "list_price_inr_per_seat_month": 1050,
+    "discount_percent": 10,
+    "discount_reason": "Two-year contract discount; largest eligible discount",
+    "needs_vp_approval": false,
+    "promises": [
+      {
+        "what": "Send the two-year renewal quote",
+        "due": "2026-12-12"
+      }
+    ],
+    "risks": [
+      "Slow Excel export issue remains open",
+      "SSO is unavailable on Business",
+      "Previous outage was resolved on 29 November"
+    ],
+    "sources": [
+      "C1",
+      "C5",
+      "C6",
+      "C7",
+      "C9",
+      "C10",
+      "C12",
+      "C13"
+    ]
+  },
+  "human_verified": true,
+  "usage": {
+    "completion_tokens": 2000,
+    "prompt_tokens": 930,
+    "total_tokens": 2930,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1700,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.366783554,
+    "prompt_time": 0.051215683,
+    "completion_time": 2.074216436,
+    "total_time": 2.125432119
+  }
+}

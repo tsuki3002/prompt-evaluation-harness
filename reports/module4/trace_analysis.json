@@ -1,0 +1,79 @@
+{
+  "total_trace_records": 127,
+  "evaluation_span_records": 120,
+  "latency": {
+    "llm.generate": {
+      "count": 30,
+      "average_ms": 5361.89,
+      "p95_ms": 18004.98,
+      "max_ms": 23959.46
+    },
+    "prompt.build": {
+      "count": 30,
+      "average_ms": 0.49,
+      "p95_ms": 0.78,
+      "max_ms": 1.23
+    },
+    "request.pipeline": {
+      "count": 30,
+      "average_ms": 5365.3,
+      "p95_ms": 18008.72,
+      "max_ms": 23963.44
+    },
+    "result.save": {
+      "count": 30,
+      "average_ms": 0.94,
+      "p95_ms": 2.11,
+      "max_ms": 2.13
+    }
+  },
+  "token_usage": {
+    "gemini": {
+      "prompt_tokens": 13381,
+      "completion_tokens": 2214,
+      "total_tokens": 15595,
+      "requests": 15
+    },
+    "groq": {
+      "prompt_tokens": 12857,
+      "completion_tokens": 15922,
+      "total_tokens": 28779,
+      "requests": 15
+    }
+  },
+  "span_status": {
+    "success": 120
+  },
+  "slowest_llm_requests": [
+    {
+      "session_id": "groq-TC020-run1",
+      "trace_id": "1d283d10-bd84-4fa6-ac7f-b0443f8e2ca7",
+      "duration_ms": 23959.46,
+      "status": "success"
+    },
+    {
+      "session_id": "groq-TC011-run1",
+      "trace_id": "974ac040-1dd4-4ae2-8f9e-fa38cec3d27d",
+      "duration_ms": 18004.98,
+      "status": "success"
+    },
+    {
+      "session_id": "groq-TC025-run1",
+      "trace_id": "a0d62316-2466-4a23-a765-328c6b0ffaa9",
+      "duration_ms": 17902.17,
+      "status": "success"
+    },
+    {
+      "session_id": "groq-TC018-run1",
+      "trace_id": "a94e12df-a69d-45fe-bfae-88dbbf21ce42",
+      "duration_ms": 14971.48,
+      "status": "success"
+    },
+    {
+      "session_id": "groq-TC023-run1",
+      "trace_id": "84a1670e-12a3-4a47-96ca-5f8cf30b8802",
+      "duration_ms": 14487.67,
+      "status": "success"
+    }
+  ]
+}

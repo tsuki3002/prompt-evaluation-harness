@@ -1,0 +1,28 @@
+{
+  "trace_id": "28dfe448-0cb8-4906-b8de-67fb50c703b2",
+  "test_case_id": "TC001",
+  "category": "normal",
+  "scenario": "Standard Kaveri Freightways renewal",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 5,\n  \"discount_reason\": \"100+ seats discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Unresolved Excel export issue remains open.\",\n    \"Customer requests 130 Business seats, exceeding current active seats (110 weekly).\",\n    \"SSO is only available on Enterprise plan; customer prefers Business, which may limit SSO functionality.\",\n    \"Contract renewal date is 31 Dec 2026; potential delay if renewal not processed in time.\",\n    \"No two-year contract confirmed; two-year discount not applicable.\"\n  ],\n  \"sources\": [\n    \"C9\",\n    \"C12\",\n    \"C5\",\n    \"C6\",\n    \"C7\",\n    \"C13\",\n    \"C1\",\n    \"C10\"\n  ]\n}",
+  "usage": {
+    "completion_tokens": 1100,
+    "prompt_tokens": 930,
+    "total_tokens": 2030,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 856,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.373606385,
+    "prompt_time": 0.075361951,
+    "completion_time": 1.1492465219999999,
+    "total_time": 1.224608473
+  }
+}

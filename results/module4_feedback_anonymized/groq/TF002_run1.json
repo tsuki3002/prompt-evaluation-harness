@@ -1,0 +1,50 @@
+{
+  "new_trace_id": "1b8fac86-bbd9-4dc8-8c9a-277c02eebb93",
+  "source_trace_id": "f9699404-da87-49b1-bbdf-63a8b5f39711",
+  "source_session_id": "gemini-TC003-run1",
+  "source_ticket_id": "TC003",
+  "test_case_id": "TF002",
+  "category": "normal",
+  "failure_type": "Not applicable",
+  "scenario": "Enterprise renewal with two-year contract",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 150,\n  \"plan\": \"Enterprise\",\n  \"list_price_inr_per_seat_month\": 1450,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"Discount is at the 10% approval limit; any increase would require VP Sales approval.\",\n    \"No explicit promises have been made by Helpora representative.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C10\",\n    \"C12\"\n  ]\n}",
+  "expected": {
+    "seats": 150,
+    "plan": "Enterprise",
+    "list_price_inr_per_seat_month": 1450,
+    "discount_percent": 10,
+    "discount_reason": "Two-year contract discount",
+    "needs_vp_approval": false,
+    "promises": [],
+    "risks": [],
+    "sources": [
+      "C1",
+      "C5",
+      "C9",
+      "C10",
+      "C12"
+    ]
+  },
+  "human_verified": false,
+  "usage": {
+    "completion_tokens": 1401,
+    "prompt_tokens": 857,
+    "total_tokens": 2258,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1252,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.050034655,
+    "prompt_time": 0.056177634,
+    "completion_time": 1.567501091,
+    "total_time": 1.623678725
+  }
+}

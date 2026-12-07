@@ -1,0 +1,52 @@
+{
+  "new_trace_id": "63e5d9fd-1b9f-4726-a2d0-9635eb5f6666",
+  "source_trace_id": "2f6275a7-296f-4fb5-a883-e30f362c5429",
+  "source_session_id": "gemini-TC001-run1",
+  "source_ticket_id": "TC001",
+  "test_case_id": "TF001",
+  "category": "normal",
+  "failure_type": "Not applicable",
+  "scenario": "Standard Kaveri Freightways renewal",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 130,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount (10%) and 100+ seats discount (5%) are eligible; applied the largest single discount (10%) per non-combination rule.\",\n  \"needs_vp_approval\": false,\n  \"promises\": [\n    {\n      \"what\": \"Account Manager promised a two-year quote\",\n      \"due\": \"2026-12-12\"\n    }\n  ],\n  \"risks\": [\n    \"Excel export issue remains open.\",\n    \"SSO is only available on Enterprise, but customer prefers Business.\",\n    \"Only 110 of 120 current seats are active weekly.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C6\",\n    \"C7\",\n    \"C9\",\n    \"C10\",\n    \"C12\",\n    \"C13\"\n  ]\n}",
+  "expected": {
+    "seats": 130,
+    "plan": "Business",
+    "list_price_inr_per_seat_month": 1050,
+    "discount_percent": 10,
+    "discount_reason": "Two-year contract discount; largest eligible discount",
+    "needs_vp_approval": false,
+    "promises": [
+      {
+        "what": "Send the two-year renewal quote",
+        "due": "2026-12-12"
+      }
+    ],
+    "risks": [
+      "Slow Excel export issue remains open",
+      "SSO is unavailable on Business",
+      "Previous outage was resolved on 29 November"
+    ],
+    "sources": [
+      "C1",
+      "C5",
+      "C6",
+      "C7",
+      "C9",
+      "C10",
+      "C12",
+      "C13"
+    ]
+  },
+  "human_verified": false,
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 982,
+    "total_tokens": 1254,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  }
+}

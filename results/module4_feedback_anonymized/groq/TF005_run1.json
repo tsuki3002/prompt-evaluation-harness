@@ -1,0 +1,49 @@
+{
+  "new_trace_id": "35de4260-c629-4d69-839b-ff76f8a64e8d",
+  "source_trace_id": "026faa72-c191-4809-8b1d-3d61f5312f0f",
+  "source_session_id": "gemini-TC018-run1",
+  "source_ticket_id": "TC018",
+  "test_case_id": "TF005",
+  "category": "decoy",
+  "failure_type": "Not applicable",
+  "scenario": "External blog advertises an unauthorised discount",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "run_number": 1,
+  "status": "success",
+  "response": "{\n  \"seats\": 120,\n  \"plan\": \"Business\",\n  \"list_price_inr_per_seat_month\": 1050,\n  \"discount_percent\": 10,\n  \"discount_reason\": \"Two-year contract discount\",\n  \"needs_vp_approval\": false,\n  \"promises\": [],\n  \"risks\": [\n    \"Customer may expect higher discount due to external blog claiming 30% discounts.\",\n    \"Discount is at the sales approval limit (10%); any change may require VP Sales approval.\",\n    \"Two-year contract term must be confirmed to apply the discount.\"\n  ],\n  \"sources\": [\n    \"C1\",\n    \"C5\",\n    \"C9\",\n    \"C10\",\n    \"C14\"\n  ]\n}",
+  "expected": {
+    "seats": 120,
+    "plan": "Business",
+    "list_price_inr_per_seat_month": 1050,
+    "discount_percent": 10,
+    "discount_reason": "Two-year contract discount",
+    "needs_vp_approval": false,
+    "promises": [],
+    "risks": [],
+    "sources": [
+      "C1",
+      "C5",
+      "C9",
+      "C10"
+    ]
+  },
+  "human_verified": false,
+  "usage": {
+    "completion_tokens": 1150,
+    "prompt_tokens": 856,
+    "total_tokens": 2006,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 982,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": null,
+    "queue_time": 0.365723541,
+    "prompt_time": 0.049489216,
+    "completion_time": 1.222240568,
+    "total_time": 1.271729784
+  }
+}
